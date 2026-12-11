@@ -51,6 +51,17 @@ with battery-backed saves write them to `<game>.srm` next to the ROM, about a se
 stops writing and again when you quit the game. **Settings > Show FPS** puts a frame rate and CPU
 load meter in the black band above the picture.
 
+## Install with PicoMultiLoader
+
+Download `emu16-pml-v<version>.zip` from the [latest release](https://github.com/hexadevti/emu16/releases/latest)
+and unzip it onto the root of the SD card. It makes the `/emu16/` folder with the firmware
+(`emu16-p4.bin`), `app.ini` and `icon.bmp`, so
+[PicoMultiLoader](https://github.com/hexadevti/PicoMultiLoader) shows it on Home with its icon,
+under Emulators. The ROMs go under `/roms/`, as above.
+
+To make the zip from a P4 build (`--build-path build-rel-p4`, see Building), run
+`python tools/pml-app/package.py <version>`. It writes `build-pml/emu16/` and the zip.
+
 ## Building
 
 ### PicoCalc P4 (arduino-cli)
